@@ -72,3 +72,32 @@ Return
   "status": "IN_PARTY"
 }
 ```
+
+
+## Add to Inventory
+`POST`
+
+`/inventory/add`
+
+```json
+{
+  "itemId": 1,
+  "quantity": 1
+}
+```
+
+## Starter
+`GET`
+
+`/starter`
+
+Returns Monsters with abilities
+
+`POST`
+
+`/starter`
+
+
+
+
+
