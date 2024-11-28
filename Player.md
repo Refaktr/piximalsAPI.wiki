@@ -45,3 +45,30 @@ Returns
       - buyPrice
       - sellPrice
 
+## Menagerie
+`Get`
+
+`/menagerie`
+
+Return
+- id
+- name
+- type
+- status
+- species
+- rarity
+- URL
+- abilities
+- hp
+- ap
+
+`POST`
+
+`/menagerie`
+
+```json
+{
+  "id": 123,
+  "status": "IN_PARTY"
+}
+```
